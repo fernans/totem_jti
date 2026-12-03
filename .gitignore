@@ -1,0 +1,19 @@
+# Packaged / generated AIR application (rebuild from jti.fla)
+jti.app/
+
+# Packaged archives and transfer copies (regenerable / reference)
+jti.app.zip
+docs/wetransfer-941972.zip
+material/Graficos_app_totem.zip
+
+# Third-party confidential document (excluded from publication)
+docs/JTI Foundation*.pdf
+
+# OS / IDE artifacts
+Thumbs.db
+desktop.ini
+.DS_Store
+__MACOSX/
+.vs/
+*.user
+*.log
