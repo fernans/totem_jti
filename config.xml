@@ -1,0 +1,25 @@
+﻿<fondo imagen="data/FONDO_1280x1024.jpg" />
+<cerrar imagen="data/Boton_Cerrar.png" x="1165" y="293" />
+<tiempos inactividad="10" seleccion="2" />
+
+<ficha imgx="68" imgy="302" textx="698" texty="302" travelx="630" travely="0" time="1" />
+
+<seccion x="32" y="153" base="data/thumbnails/thumb_01.jpg" over="data/thumbnails/over_01.jpg" foto="data/fotos/01.jpg" texto="data/fichas/ficha_01.png" />
+<seccion x="335" y="153" base="data/thumbnails/thumb_02.jpg" over="data/thumbnails/over_02.jpg" foto="data/fotos/02.jpg" texto="data/fichas/ficha_02.png" />
+<seccion x="638" y="153" base="data/thumbnails/thumb_03.jpg" over="data/thumbnails/over_03.jpg" foto="data/fotos/03.jpg" texto="data/fichas/ficha_03.png" />
+<seccion x="941" y="153" base="data/thumbnails/thumb_04.jpg" over="data/thumbnails/over_04.jpg" foto="data/fotos/04.jpg" texto="data/fichas/ficha_04.png" />
+
+<seccion x="32" y="360" base="data/thumbnails/thumb_05.jpg" over="data/thumbnails/over_05.jpg" foto="data/fotos/05.jpg" texto="data/fichas/ficha_05.png" />
+<seccion x="335" y="360" base="data/thumbnails/thumb_06.jpg" over="data/thumbnails/over_06.jpg" foto="data/fotos/06.jpg" texto="data/fichas/ficha_06.png" />
+<seccion x="638" y="360" base="data/thumbnails/thumb_07.jpg" over="data/thumbnails/over_07.jpg" foto="data/fotos/07.jpg" texto="data/fichas/ficha_07.png" />
+<seccion x="941" y="360" base="data/thumbnails/thumb_08.jpg" over="data/thumbnails/over_08.jpg" foto="data/fotos/08.jpg" texto="data/fichas/ficha_08.png" />
+
+<seccion x="32" y="567" base="data/thumbnails/thumb_09.jpg" over="data/thumbnails/over_09.jpg" foto="data/fotos/09.jpg" texto="data/fichas/ficha_09.png" />
+<seccion x="335" y="567" base="data/thumbnails/thumb_10.jpg" over="data/thumbnails/over_10.jpg" foto="data/fotos/10.jpg" texto="data/fichas/ficha_10.png" />
+<seccion x="638" y="567" base="data/thumbnails/thumb_11.jpg" over="data/thumbnails/over_11.jpg" foto="data/fotos/11.jpg" texto="data/fichas/ficha_11.png" />
+<seccion x="941" y="567" base="data/thumbnails/thumb_12.jpg" over="data/thumbnails/over_12.jpg" foto="data/fotos/12.jpg" texto="data/fichas/ficha_12.png" />
+
+<seccion x="32" y="774" base="data/thumbnails/thumb_13.jpg" over="data/thumbnails/over_13.jpg" foto="data/fotos/13.jpg" texto="data/fichas/ficha_13.png" />
+<seccion x="335" y="774" base="data/thumbnails/thumb_14.jpg" over="data/thumbnails/over_14.jpg" foto="data/fotos/14.jpg" texto="data/fichas/ficha_14.png" />
+<seccion x="638" y="774" base="data/thumbnails/thumb_15.jpg" over="data/thumbnails/over_15.jpg" foto="data/fotos/15.jpg" texto="data/fichas/ficha_15.png" />
+<seccion x="941" y="774" base="data/thumbnails/thumb_16.jpg" over="data/thumbnails/over_16.jpg" foto="data/fotos/16.jpg" texto="data/fichas/ficha_16.png" />
